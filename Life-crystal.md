@@ -1,0 +1,1 @@
+A life crystal is a very rare item. It can not be obtained, and can only be found in the pyramids with a very small chance. When using imposes the effects of absorption and regeneration level 5 per minute.
